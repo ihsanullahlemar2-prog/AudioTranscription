@@ -1,0 +1,27 @@
+# Mutable operational data and secrets - NEVER commit
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & credentials
+.env
+.env.*
+credentials/
+*.token
+*token*.json
+client_secret*.json
+service_account*.json
+
+# Mutable pipeline data
+input/
+work/
+checkpoints/
+output/
+logs/
+config/project.json
+
+# OS / editor artifacts
+.DS_Store
+*.tmp
