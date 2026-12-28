@@ -21,6 +21,11 @@ checkpoints/
 output/
 logs/
 config/project.json
+**/config/project.json
+not_done_clips/
+share_for_colleague/
+monograph/
+*.crdownload
 
 # OS / editor artifacts
 .DS_Store
