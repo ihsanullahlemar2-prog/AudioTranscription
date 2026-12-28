@@ -1,0 +1,70 @@
+# PETRa Audit Summary — Shona (`sna_Latn-BASE`, 213 Clips)
+
+- **Guide:** `PETRa_Multilingual_Guide_v2.docx`
+- **Files Received / Sections Returned:** **213 / 213**
+- **Total Duration:** 04:58:49 (`17928.91 s`)
+- **Pass 1 + Pass 2 Blind Audit:** **213 / 213 completed** (`audio_verified=True`)
+- **Verdicts:** {'Accepted': 160, 'Problem: Audible speech, Wrong language': 2, 'Problem: Wrong language': 26, 'Problem: Distorted': 3, 'Problem: Not one take, Distorted, Wrong language': 2, 'Problem: Distorted, Wrong language': 1, 'Problem: Silence over 10 s': 3, 'Problem: Too short': 4, 'Problem: Audible speech': 9, 'Problem: Unintelligible, Distorted': 1, 'Problem: Music': 2}
+- **Pause over 5 s:** 4
+- **Codeswitching clips:** 112
+- **Noise clips (after reconciliation):** 98
+- **Clips with Flags:** 1
+- **Hold for review clips:** 113
+- **Pass 1 vs Pass 2 disagreements logged:** 110
+- **Word Output:** `output/PETRa_Shona_sna_Latn-BASE_NotDone.docx`
+- **Audit JSON:** `output/PETRa_Audit_Shona_213_clips.json`
+
+## Problem Clips
+- **#002** `mdcbenchcollector__sna_Latn-BASE__02b392d8fe234fd78be385085ba528bc.wav` (02:00) — `Problem: Audible speech, Wrong language`
+- **#003** `mdcbenchcollector__sna_Latn-BASE__062bb2006404444eb4dbbf7a5caaeb95.wav` (02:10) — `Problem: Wrong language`
+- **#008** `mdcbenchcollector__sna_Latn-BASE__126cc1a029f1429da639d151fafc01c5.wav` (00:47) — `Problem: Wrong language`
+- **#009** `mdcbenchcollector__sna_Latn-BASE__1526f3ed2daa4ac2b5b641198997cb3b.wav` (00:45) — `Problem: Wrong language`
+- **#010** `mdcbenchcollector__sna_Latn-BASE__15c1e3da7f83411e8d15024ed8907a65.wav` (01:15) — `Problem: Wrong language`
+- **#012** `mdcbenchcollector__sna_Latn-BASE__1ca04eb1cc4a421c97178053de270764.wav` (00:44) — `Problem: Distorted`
+- **#014** `mdcbenchcollector__sna_Latn-BASE__1e6f50c597f2402cb55d3acd96b7a414.wav` (01:51) — `Problem: Wrong language`
+- **#015** `mdcbenchcollector__sna_Latn-BASE__1f92a8de44c94f8fac619006784d7db2.wav` (00:35) — `Problem: Wrong language`
+- **#024** `mdcbenchcollector__sna_Latn-BASE__2c608c0935ee4c4a8d03aa5b4565d045.wav` (01:47) — `Problem: Wrong language`
+- **#028** `mdcbenchcollector__sna_Latn-BASE__3371922a29e4430b8645adc4665c89d6.wav` (03:36) — `Problem: Wrong language`
+- **#030** `mdcbenchcollector__sna_Latn-BASE__36ebe63dd4ec408b86f203d0f2d0d1bc.wav` (01:11) — `Problem: Wrong language`
+- **#032** `mdcbenchcollector__sna_Latn-BASE__38a2280a4344428ab968e0a57b134ef1.wav` (01:47) — `Problem: Wrong language`
+- **#047** `mdcbenchcollector__sna_Latn-BASE__60ebf6f91d52449aa740b1170d87065d.wav` (01:35) — `Problem: Wrong language`
+- **#051** `mdcbenchcollector__sna_Latn-BASE__6c12bcb3168f43b2931e0a9a4a36f95c.wav` (01:11) — `Problem: Wrong language`
+- **#054** `mdcbenchcollector__sna_Latn-BASE__704551da0ff34f0ca8458e2ead0e7151.wav` (00:34) — `Problem: Not one take, Distorted, Wrong language`
+- **#055** `mdcbenchcollector__sna_Latn-BASE__7107a4eb40e040d2afae01fbf1d4972d.wav` (00:29) — `Problem: Wrong language`
+- **#060** `mdcbenchcollector__sna_Latn-BASE__795a90a592df437c867e6746464be700.wav` (01:15) — `Problem: Wrong language`
+- **#061** `mdcbenchcollector__sna_Latn-BASE__7b00e8aeebed488f8669690a6380e85c.wav` (00:37) — `Problem: Distorted`
+- **#064** `mdcbenchcollector__sna_Latn-BASE__8064827626c5469cb4ae560e16f22e90.wav` (00:41) — `Problem: Distorted, Wrong language`
+- **#065** `mdcbenchcollector__sna_Latn-BASE__8263de9b085b4d6f8674ebe942b32087.wav` (02:15) — `Problem: Silence over 10 s`
+- **#066** `mdcbenchcollector__sna_Latn-BASE__83109f0a84ce41d5a037bee270e05ada.wav` (02:00) — `Problem: Audible speech, Wrong language`
+- **#072** `mdcbenchcollector__sna_Latn-BASE__89d233a878c04054ac4057559c06e30e.wav` (00:28) — `Problem: Not one take, Distorted, Wrong language`
+- **#076** `mdcbenchcollector__sna_Latn-BASE__90ea0089100b4e4d8e17c5569f095e75.wav` (00:28) — `Problem: Wrong language`
+- **#078** `mdcbenchcollector__sna_Latn-BASE__917abcc6486148b6914251582aeea98f.wav` (00:30) — `Problem: Wrong language`
+- **#079** `mdcbenchcollector__sna_Latn-BASE__93181c2bf7994046acf08eafaebcf893.wav` (01:08) — `Problem: Wrong language`
+- **#081** `mdcbenchcollector__sna_Latn-BASE__97e5a35e768c4039ab464942aaebcaa9.wav` (02:02) — `Problem: Wrong language`
+- **#093** `mdcbenchcollector__sna_Latn-BASE__aab5de818dbc4ab48dd5b73866c2f9b3.wav` (00:29) — `Problem: Wrong language`
+- **#094** `mdcbenchcollector__sna_Latn-BASE__ab808301770c410a8dec69b7c2b54311.wav` (00:03) — `Problem: Too short`
+- **#104** `mdcbenchcollector__sna_Latn-BASE__bf837510ced549018f1932157af15195.wav` (00:34) — `Problem: Wrong language`
+- **#106** `mdcbenchcollector__sna_Latn-BASE__c1a9b57cc49344368f222282077c6383.wav` (02:28) — `Problem: Wrong language`
+- **#114** `mdcbenchcollector__sna_Latn-BASE__e7fe2272fb7042658e0f38be431b95be.wav` (02:18) — `Problem: Wrong language`
+- **#117** `mdcbenchcollector__sna_Latn-BASE__ec12617a6fb7493d9157055fe19fa46b.wav` (01:17) — `Problem: Wrong language`
+- **#121** `mdcbenchcollector__sna_Latn-BASE__f2ce4919114d4d54b1303361bc593c5b.wav` (01:20) — `Problem: Wrong language`
+- **#124** `mdcbenchcollector__sna_Latn-BASE__f555839a44f94d4eac33f62a0c0683d0.wav` (01:04) — `Problem: Wrong language`
+- **#128** `telegram__PRIVATE-g6-lang=sna_Latn-cat=BASE-spk1=mshungwe-spk2=tinoe33__39420.ogg` (00:02) — `Problem: Too short`
+- **#129** `telegram__PRIVATE-g6-lang=sna_Latn-cat=BASE-spk1=mshungwe-spk2=tinoe33__39421.ogg` (00:05) — `Problem: Too short`
+- **#130** `telegram__PRIVATE-g6-lang=sna_Latn-cat=BASE-spk1=mshungwe-spk2=tinoe33__39436.ogg` (00:01) — `Problem: Too short`
+- **#153** `telegram__PRIVATE-g6-lang=sna_Latn-cat=BASE-spk1=mshungwe-spk2=tinoe33__39873.ogg` (01:59) — `Problem: Audible speech`
+- **#182** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__26327.ogg` (01:28) — `Problem: Audible speech`
+- **#186** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27044.ogg` (01:30) — `Problem: Audible speech`
+- **#187** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27063.ogg` (01:30) — `Problem: Audible speech`
+- **#189** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27207.ogg` (01:28) — `Problem: Unintelligible, Distorted`
+- **#191** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27278.ogg` (01:29) — `Problem: Audible speech`
+- **#193** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27296.ogg` (01:21) — `Problem: Audible speech`
+- **#195** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27446.ogg` (01:30) — `Problem: Audible speech`
+- **#196** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27490.ogg` (01:29) — `Problem: Distorted`
+- **#197** `telegram__PUBLIC-g3-lang=sna_Latn-cat=BASE-spk1=DuceofAfricaD-spk2=Gwinzymnangi__27510.ogg` (00:32) — `Problem: Audible speech`
+- **#198** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__25534.ogg` (03:01) — `Problem: Silence over 10 s`
+- **#199** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__25567.ogg` (03:01) — `Problem: Music`
+- **#201** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__25639.ogg` (03:02) — `Problem: Music`
+- **#205** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__25775.ogg` (03:01) — `Problem: Silence over 10 s`
+- **#207** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__25906.ogg` (00:36) — `Problem: Wrong language`
+- **#209** `telegram__PUBLIC-g4-lang=sna_Latn-cat=BASE-spk1=rxy5ythf-spk2=Munashe20__26290.ogg` (00:34) — `Problem: Audible speech`
