@@ -24,14 +24,16 @@ Read and strictly follow these files first:
 3. **Why**: Any newly added clips on the source portal will be **completely new and NOT marked as done**. You MUST compare every discovered clip's `id` (and `pair` + audio hash) against `/workspaces/AudioTranscription/petra/not_done_clips` so zero previously downloaded or audited clips are duplicated.
 
 ## 3. Fetch Only Newly Added Clips from the Source Portal
-1. Log into the MDC / post-editing web portal using **Python + Playwright + headless Chrome** and the Codespace secrets for username/password.
+1. Log into `https://mdc-dataset-toolbox-ifuhj.ondigitalocean.app/app/petrabench` using **Python + Playwright + headless Chrome** and the Codespace secrets (`MDC_USER`, `MDC_PASS` from `/workspaces/.codespaces/shared/user-secrets-envs.json` or env vars).
    - If a CAPTCHA, 2FA, or anti-bot gate appears, stop immediately and ask me to complete it.
-2. Enumerate all currently available / not-done clips per language on the portal.
+2. Enumerate **both** queues on `petrabench` across all language pairs (from `/app/mdcbenchcollector/api/dashboard` and `/app/petrabench/api/review-options`):
+   - **Queue A (Editor-reviewed / pending admin review):** For each `(pair, editor)` in `GET /app/petrabench/api/review-options`, paginate `POST /app/petrabench/api/batch` with `{"pair": pair, "review_of": editor, "exclude": exclude}` until `items` is empty.
+   - **Queue B (Unassigned / not-yet-post-edited, e.g. Khmer `khm_Khmr-BASE`):** For every language pair in `/app/mdcbenchcollector/api/dashboard`, paginate `POST /app/petrabench/api/batch` with `{"pair": pair, "exclude": exclude}` (omitting `review_of`) until `items` is empty.
 3. Filter out every clip whose `id` already exists in `/workspaces/AudioTranscription/petra/not_done_clips/manifest.csv` or `/workspaces/AudioTranscription/petra/not_done_clips/*/clips.csv`.
-4. Download **only the newly added clips** into `/workspaces/AudioTranscription/petra/not_done_clips_new/<lang_dir>/` (keeping a clean `manifest.csv` and per-language `clips.csv` for the new batch).
+4. Download **only the newly added / unseen clips** from `/app/petrabench/audio/<id>` into `/workspaces/AudioTranscription/petra/not_done_clips_new/<lang_dir>/` (keeping a clean `manifest.csv` and per-language `clips.csv` for the new batch).
    - Reject any HTML/interstitial responses and verify every downloaded file is non-empty and decodable.
    - Compute SHA-256 and MD5 hashes and confirm no exact binary duplicates exist against previously downloaded clips.
-   - Report the exact per-language count of newly added clips before starting audio processing (and ask whether to also finish any remaining older clips like Vietnamese `96` if needed).
+   - Report the exact per-language count of newly added clips (separating Queue A vs Queue B) before starting audio processing (and ask whether to also finish any remaining older clips like Vietnamese `96` if needed).
 
 ## 4. Mandatory Two-Pass PETRa Workflow (Per Language Batch)
 
