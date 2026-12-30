@@ -1,0 +1,41 @@
+{
+  "index": 105,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40376.ogg",
+  "duration": "01:02",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Markaasaa ninkii buu arkay, isagu markaa muu garan qofka wax xasuustana waa qofka abaalka loo galay ogtahay, ninkii abaalka loo galay baa markaa xasuustay saaxiibkay ah. Markaasuu yidhi ninkaa waan garanayaa niyow markaa saakuu yidhi oo sidee ku garanaysaa? Ninkaasi waa ninkaan kaaga sheekayn jiray buu yidhi, ninkaasi waa ninkii mar i caawiyay, ninkaasi waa ninkii nolosha yacnii waxyaabaha aan ugu jecelahay xataa in la ii qabto ninkii ii qabtay weeyaan. Ninkii buu u yeedhay wuxuu ku yidhi ma garanaysaa, maya ku ma garanayo. Hadda uu ku yidhi anaa ku garanayo, oo sidee ah? Ma xasuusataa buu ku yidhi yar aad caawisay aduu ilaa 4 sano ka hor? Haa, may ma xasuusto buu ku yidhi markaa suu ku yidhi {Okay} haddaad xasuusanayn anaa ku xasuusinaya buu ku yidhi. Yar maalin kuu yimid kuu dar sheegtay kuu yidhi niyow baahi baa i haysa lacag la’aan baa i haysa moobilkaygii baa la iga xaday waxaa cuno ma i siin kartaa oon ku taalo. {Okay} war ama yarkii baa taasi waan is beddeshay waxaas iska wada sheekaysteen.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {Okay} (00:44); {Okay} (00:57)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 0,
+  "hesitations_note": "0 hesitations in the 01:02 clip; rechecked — speaker tells the story smoothly with conversational discourse markers (yacnii, ma garanaysaa).",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

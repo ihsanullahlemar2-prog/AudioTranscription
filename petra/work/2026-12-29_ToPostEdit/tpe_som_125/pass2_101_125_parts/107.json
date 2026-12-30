@@ -1,0 +1,41 @@
+{
+  "index": 107,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40554.ogg",
+  "duration": "01:43",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Haa laakiin saas way tahay haddana maanta haddii aan ku idhaahdo niyow ma iga dhaadhicin kartaa in diraysku uu ka dhigay ardayda mid siman ama mid qurux badan maxaad igu jawaabi lahayd? Inta kale ma aaminsan tahay 5 cisho oo isku xigta isku dhar la gashan yahay inay yacnii dadka qaarkood ay ku abuurayso madax xanuun iyo waxyaabaha {depression}-ka waxa loo yaqaanno? {So} adiga ahaan yacnii sidee kula tahay? Waayo anigu waxyaabaha aan ka soo horjeedo waa waxaas weeyaan inay maskaxdayda waxaasi buuq ku furaan in wiilal iyo gabdhaba la wada gashan yahay dhar isku mid ah, wax isku mid ah. {Even} hadday noqoto huruud, hadday noqoto caddaan, hadday noqoto madow. Waayo waddamada Yurub markaad ka timaaddo dharka qof walba ikhtiyaarkiisa iska xidhanaya wixii uu awoodo qofku iska xidhanaya, qof kugu xukumaya ma jirto, dharka haddii laga waayo iskuulka waad ka baxaysaa ama waa lagaa eryayaa qof kugu odhanaya ma jirto. Muhiimadda ugu weyni waxa weeyaan inaad marka hore aad is fahantaan ma garanaysaa aad fahanto in waxani ay ahayn wax muhiim ah. Waayo haddii aad soo xidhan waydo ama uu kaa xumaado uu dee kaa jeexmo amase uu kaa iskugubo iskuulka ma gali kartid. Laakiin dharkaaga hadday midi kaa xumaato midda kale ayaad galaysaa. {So} taasina waa mid aad iyo aad u fiican.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {depression} (00:27); {So} (00:29); {Even} (00:49); {So} (01:39)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 0,
+  "hesitations_note": "0 hesitations in the 01:43 clip; rechecked — speaker uses natural discourse markers (yacnii, ma garanaysaa) without bracketed vocal hesitations.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

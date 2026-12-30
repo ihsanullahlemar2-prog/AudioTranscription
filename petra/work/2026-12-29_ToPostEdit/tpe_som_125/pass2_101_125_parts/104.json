@@ -1,0 +1,41 @@
+{
+  "index": 104,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40371.ogg",
+  "duration": "01:37",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Haa niyow runtii way fiican tahay inaad gudo abaalka laguugula galay oo si fiican u gudo haddaanad hayn xataa inaad qofkaa yacnii aad qalbiga ugu haysid uun inaad gudi doonto. {So} marka qisadan waxaan kuugu keenay waxa weeyaan yar aan saaxiib nahay baa iiga sheekeeyay wuxuu i yidhi: niyow beri anoo gobol kale oonan gobolkayga ahayn aaday yacnii aanan haysan wax cunta ah aanan haysan yacnii wax lacag ah oo yacnii tilifoonkiisii laga xaday oo xaaladu ku cakiran tahay baa yar maqaaxi meesha ku lahaa wuu u tagay. Markaa wuu u dar sheegtay wuxuu ku yidhi niyow baahi baa i haysa nin magaalada ku cusubna waan ahay, niyow adiguna i ma garanaysid ana ku ma garanayo {so} xaaladaasaa igu dhacday oo tilifoonkaygii baa la iga xaday, magaaladaydii xataa waxaan ugu noqdo ma aqaano, niyow caawa wuu yidhi haddaad i caawin kartid cunto wuu i siin kartid. Isagu markaa ahaa wuu ka qariyay isagu markaa ahaa wuu ka qariyay runtaa laakiin wuxuu ninkii siiyay waxa weeyaan waa cunto inuu tigidhkiisii ka bixiyo inuu ma garanaysaa uu moobil u iibiyay isagoon xataa wax kontakti ah ka qaadan. Yacnii tilifoon uu lacag ku iibsaday uu siiyay. Niyow ninkii sidii buu ku baxay wuxuu aaday markaa magaaladiisii buu ku laabtay. Ninkii beri dambe dambe dambe isagii ninkii oo ganacsade iska noqday oo bakhaar iska yeeshay maalmahaa badhtood u socday safar shaqo iyo waxaa baa yimid magaaladii ninkii ninkii hore ee soo caawiyay.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "yes – second person's voice clearly audible in the background (00:59–01:02)",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Problem: Audible speech",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {So} (00:13); {so} (00:48); {so} (01:12)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 0,
+  "hesitations_note": "0 hesitations in the 01:37 clip; rechecked — speaker uses natural conversational discourse fillers (yacnii, ma garanaysaa) without bracketed vocal hesitations.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "Confirm exact words of brief background voice around 00:59–01:02.",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

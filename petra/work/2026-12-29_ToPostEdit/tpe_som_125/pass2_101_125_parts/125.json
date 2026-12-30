@@ -1,0 +1,41 @@
+{
+  "index": 125,
+  "filename": "mdcbenchcollector__som_Latn-BASE__e481ecd6bef04261b884dff325a2a429.wav",
+  "duration": "01:19",
+  "speaker": "subeirr1",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "[Een] magaalada run ahaantii aan joogo oo kale xayawaanada aadka guryaha u soo dhowaada ama guryaha ama waddooyinka oo kale yimaada oo kale waxa ka mid ah eyda iyo bisadaha iyo waxa kaloo aad ugu badan marmar [een] yimaada oo kale lo’da, waxa kaloo yimaada geela [een] waxa kaloo aad u yimaada oo kale oo dee aadna aan u dhaqanno anaga waxa weeyaan adhiga iyo digaagga. Markaa bisadda oo kale run ahaantii horta guri walba lagama waayi karo, guri walba ayay joogtaa baan dhihi karaa. [Een] Eydana waxaan oran karaa magaalo walba magaalada ay ka nabad badan tahay ama ay ka xasilloon tahay eyda ayaa ku badan markaa magaaladan hadda aan joogo waxa aad ugu badan run ahaantii eyda oo habeenkii xitaa markaad seexanaysid oo kale iyagoo ciyaya ayaad maqlaysaa [een] subixii oo kale markaad soo kacdo waddada aad maraysid oo kale iyagoo raxan-raxan u joogo ayaad waddada ku sii dhaafeysaa. Markaad soo hoyanaysidna dabcan waxa weeye iyagoo sidii oo kale raxan-raxantii u fadhiya ama magaciisa u socdo ayaad arkaysaa markaa xayawaanada ugu badan waxa ka mid ah eydaas, bisadaha iyo geela. Run ahaantii waxyaabaha Soomaalidu aadka u dhaqdaan waxa ka mid ah geela, lo’da, adhiga iyo digaagga oo run ahaantii aad ugu badan magaalooyinka iyo baadiyaha labadaba. Markaa xayawaanadaas weeye xayawaanada inta badan aan guryaha u soo dhowaada ama aan magaciisa aan waddooyinka aan ku arko.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "no",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 5,
+  "hesitations_note": "5 hesitations ([een]) counted across the 01:19 recording.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

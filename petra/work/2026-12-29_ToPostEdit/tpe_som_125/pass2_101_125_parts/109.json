@@ -1,0 +1,41 @@
+{
+  "index": 109,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40593.ogg",
+  "duration": "01:04",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Haa saaxiib aniga {point}-ga aan kuu sheegayo aan ka fikiro mar walba waa {point}-gaa weeyaan yacnii in dad aan awoodin ay jiraan taasina waa xaqiiqo. {So} insha’Allah waxaa loo samayn doonaa dadka qaanuun lagu dhaqmo oo ah qofkii dirays awoodana dirayskaa gashado qofkii aan awoodinna dharkiisa caadiga gashado. Inkastoo haddana taasi suurtagal ahayn dadna ay ku imanayaan dirays dadna ay bila dirays yihiin haddana anigu waxaan raacsanahay shacbiyad ah in bila dirays laga dhigo waayo bila dirayska qof walwalaya ma jiro laakiin dirayska qof kasta wuu ku walwalayaa. {Even} waxaa dhici kartaba in shaarkaagii markaad xaafadda timid {just} ay wax ku daateen ama ay walaalahaa ay meel ka tuureen. {So} beri toore xataa iskuulka waad ka baaqan kartaa iskuulkiina ma gali kartid bila dirays oo bila balacna ma gali kartid. {So} waxyaabo badan in laga beddelo horta way fiican tahay waddanka.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {point} (00:02, 00:05); {So} (00:11, 00:50, 00:58); {Even} (00:39); {just} (00:45)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 0,
+  "hesitations_note": "0 hesitations in the 01:04 clip; rechecked — speaker uses smooth conversational pacing with natural discourse fillers (yacnii).",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

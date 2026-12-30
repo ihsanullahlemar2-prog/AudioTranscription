@@ -1,0 +1,41 @@
+{
+  "index": 116,
+  "filename": "mdcbenchcollector__som_Latn-BASE__0b2679f55b35485da6827dff151b9217.wav",
+  "duration": "01:52",
+  "speaker": "subeirr1",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "[Een] run ahaantii bulshadeena dhexdeeda oo kale sanad walba waxaan aad aan magaciisa aan u sugaa keligayna ma aha bulshada dhan ay u sugtaa munaasabadda Ciidda iyo dabbaaldegga diimeed oo run ahaantii ah [een] laba Ciidood oo sanadkii laba jeer kala yimaada. Ciidahaasna qof walbo magaciisa [een] magaciisa oo diinteena magaciisa haysta uu aad u sugo. [Een] maadaama ay tahay maalin dabbaaldeg, maalin farxadeed oo run ahaantii qaraabada iyo dadka is jecel oo kale isku yimaadaan oo la is weydaarsanayo salaan, la is weydaarsanayo hadiyado fara badan, [een] cuntooyin macaan iyadoo la cunayo. Dhalinyarta iyo carruurta oo kale markaas waxay helaan xilli fasax ah ay run ahaantii iyagana ama ku dalxiisaan ama dadkooda ku soo bartaan. [Een] waxaa kaloo magaciisa aad aan u sugnaa bisha barakaysan ee Ramadaan oo run ahaantii ah bil aad u barakaysan oo qof walboo diinteena haysta uu isagana u sugi karin ama magaciisa uu ka dharaayo inuu sugo bishaas karaamaysan oo run ahaantii ah bil afxiran ah oo afka la xidhto habeenkii cunto la cuno, laba jeer baa habeenkii cunto la cunayaa waa la afurayaa [een] xilliga maqribkii, xilliga salaadda subax soo dhowdahayna waa la suxuuranaa. Maalinkii xilliga cadceedda ay soo baxdo ilaa cadceed dhacna afkaasaa la xirnaanayaa. Taasoo run ahaantii aan ku nooleynayno waxa weeyaan iimaankeena iyo run ahaantii Ilaahay waxa uu na faray aan ku samaynayno. Marka waxaan dhihi karaa [een] 3 dabbaaldeg ayaa magaciisa sanadkii [een] anagu aan leenahay oo aanaan sugi karin. Mid waa Ramadaanka, bisha barakaysan ee Ramadaan, midna waxa weeyaan labana waa laba Ciidood, midna waxaa la dhahaa Ciid [een] Fidriga ah iyo Ciid Carafo oo run ahaantii laba Ciidood oo cajiib run ahaantii ah maadaama aan fasax iyo farxad iyo raynrayn aan run ahaantii aan ku qaadano maalmahaas.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "no",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 10,
+  "hesitations_note": "10 hesitations ([een]) counted across the 01:52 recording.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

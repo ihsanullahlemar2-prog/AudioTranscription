@@ -1,0 +1,41 @@
+{
+  "index": 120,
+  "filename": "mdcbenchcollector__som_Latn-BASE__3a1b815898814f41a1b683bbd7523a9b.wav",
+  "duration": "00:45",
+  "speaker": "subeirr1",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Run ahaantii [een] lacagahaas lagu [een] lagu isticmaalaayo in la gaaro [een] meeraha Mars run ahaantii [een] ma dhihi karo horta waxa weeyaan [een] dhaqaale ama waxa weeyaan wax la lumiyay weeyaan kolay ma dhihi karo [een] laakiin kolay waa faa’iido soo korodhay oo run ahaantii waxaa la rajaynayaa mustaqbalka inay magaciisa nolol ka suurtoobayso meeshaas [een] meerahaas oo kale ayaa la soo hubinayaa markaa ismalihi aniga wax [een] magaciisa [een] in lacagahaas saas u badan ayaa lagu khasaarinayaa in meeshaas la tago [een] ismalihi markaa muhiim bay u tahay dhihi karaa aniga mustaqbalka magaciisa inuu dadka meeshaas dego karo in la soo hubiyo inay nolol ka suurtoobayso markaa khasaare ma aha in lacag ama kharash lagu bixiyo in meerahaas la gaaro.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "no",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 10,
+  "hesitations_note": "10 hesitations ([een]) counted across the 00:45 recording.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

@@ -1,0 +1,41 @@
+{
+  "index": 118,
+  "filename": "mdcbenchcollector__som_Latn-BASE__36a0b0c9dc9b4cf5b556c253dddbb1a9.wav",
+  "duration": "02:47",
+  "speaker": "subeirr1",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "[Een] run ahaantii [een] haddaan isku dayo su’aashaas [een] waxaan sameeyo si aan gurigayga u qaboojiyo maalmaha kulaylaha. Run ahaantii horta [een] jawiga kulaylaha waxa weeyaan jawi aad u daran oo maadaama horta Soomaaliya aan joogno jawi kulaylaha run ahaantii bisha koowaad waa iska caadiyo bisha saddexaad iyo bisha afaraad waxay ka mid tahay bilaha run ahaantii ugu kulul marka Soomaaliya la joogo. [Een] maalmaha ay cimiladu magaciisa ay aad u kulushahay oo kale waxaan adeegsadaa dhawr qaab oo aan guriga ku qaboojiyo si uu jawigu markaas uu u noqdo mid degan oo raaxo leh oo dabiici ah si hawo fiican ama qabow yar aan u helno. [Een] marka hore subaxdii hore intayna qorraxdu waxa soo bixin oo kale waxaan furaa daaqadaha iyo albaabada si neecaw qabow magaciisa ay guriga u soo gasho. [Een] kadib markay qorraxdu xoogaa ay soo kululaato oo kale barqadii marka la gaaro oo kale 11-ka subaxnimo ilaa 12-ka duhur markay ku dhowdahay oo kale uu kulaylku bilaabmo ayaan waxaan xiraa daaqadaha iyo xoogaa albaabadana waan laabaa. Waxaan soo daayaa [een] magaciisa daahmanka oo kale ama daahyo adag hadday i yaallaan oo kale markasta daaqadaan ku xiraa si magaciisa ay u ilaaliyaan ama magaciisa guriga ugu ilaaliyaan inay u soo gudbaan falaaraha qorraxda oo kale. [Een] run ahaantii sidoo kale waxaan sameeyaa [een] waxaan shidaa [een] marwaxad ama qaboojiyaha guriga oo kale ayaan shidaa si kulaylku magaciisa uu guriga ugu xoogaysanin. [Een] waxaan sidoo kale yareeyaa [een] isticmaalka qalabka dhaliya kulaylka sida [een] foornada, [een] laydhka oo kalena waan iska damiyaa maadaama aan run ahaantii maalintii markay tahay aanan loo baahnayn. [Een] taasina run ahaantii waxay aad iiga caawisaa inuu gurigu noqdo mid xoogaa [een] qabow oo kulaylkii xad dhaafka ahaa uu ka yaraado. [Een] tallaabooyin kaloo aan sameeyo way jiraan magaciisa si aan guriga uga ilaaliyo kulaylka xad dhaafka ah xilliyada kulaylka. Run ahaantii [een] waxaan xoogga saaraa horta inaan ka faa’iidaysto isusocodka hawada. Hawada oo kale markay socoto xilliyada hawadu socoto oo dabayshu ay socoto qabowga ay tahay xoogaa oo ah subaxdii iyo fiidkii oo kale ayaan waxaan isku dayaa in magaciisa qorraxda iman doonta inaan horta ka sii gaashaanto oo waxaan hubiyaa horta [een] qolalka magaciisa hawadooda run ahaantii marka hore aan hubiyaa. Daaqadaha oo kale ayaan furaa marka [een] subaxdii iyo fiidkii oo kaliya daaqadaha furaa. Markay cadceeddu soo kululaato oo duhur la gaaro ama barqadii oo kale daaqadaha waan iska xiraa si magaciisa kulaylka uuna gudaha magaciisa uuna u soo gudbin. Markaa run ahaantii anigana aad baan u necbahay kulaylka oo run ahaantii waxaan ka qaadaa samboor baan ka qaadaa, xanuuno kala duwan baa xitaa igu dhaca xilliyada kulaylkii oo kale. [Een] waxyaabaha teeda kale guriga aan magaciisa ku qaboojiyo waxa ka mid ah [een] marwaxadaha oo kale inaan shito marka [een] kulaylku uu jiro oo kale si gurigu u noqdo guri yaraa xoogaa qabow.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "no",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 24,
+  "hesitations_note": "24 hesitations ([een]) counted across the 02:47 recording.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

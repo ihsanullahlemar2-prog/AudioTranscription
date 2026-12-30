@@ -1,0 +1,41 @@
+{
+  "index": 110,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40621.ogg",
+  "duration": "01:31",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Saaxiib horta sababtaan ku leeyahay ma garanaysaa [een] in dawladda lagu wareejiyo weeyaan waxa weeyaan yacnii dawladdu iyadoo hadal kama keeni doonto berri toole wixii dhici doona. Laakiin waxaa dhici karta inay labada qabiil ama labada reer inay isku dhacaan oo ay ku cilladaan beereedkan sida ay wax uga soo baxayaan. Laakiin dawladdu markay hoggaamiso ay odhanayso waxaana inigaa xaq u leh, waxaana inigaa xaq u leh, dhulkana waa dhul ay dawladdu leedahay oo cid Alle cid ku soo xadgudbi karta ma jirto. Taas iyagu ahaantooda aaminayn ma ogtahay. {So} marka ma jirayo qof ka ficil celinaya berri toole dhulkan haddii beero badan ka soo baxo inuu damac ka galo, waayo dadka damaca ku badan ma ogtahay qofka. {So} markaa damaca iyo waxaasan anigu diidanahay in berri toole ka maalin uu khilaaf yimaado intay ku heshiiyaan oo dhulka beeraan oo dhulka wax dallaq ah oo qurux badan oo khudaar qurux badan uga soo baxday in berri toole ka maalin haddana ay yidhaahdaan {no}, waxani wax dhacaya ma aha, waan dhulka anagaa leh, anagaa leh saasaan diidayaa. {So} markaa haddii dawladdu leedahay dhulka oo ay beerahaana u kala qaybiso ku tidhaahdo iniguna intaasaa xaq u leedihiin anaguna idinkuna kalena intaasaa xaq u leedihiin dhulkana waa loo samaynayaa dalxiisayaasha iyo waxaana cashuurta ka soo gasha wadankaa la siinayaa, taasi waa {good point} bro.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {So} (00:42, 00:53, 01:13); {no} (01:08); {good point} (01:29)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 1,
+  "hesitations_note": "1 hesitation ([een] at 00:04) in the 01:31 clip; rechecked — speaker uses natural discourse markers (yacnii, ma garanaysaa).",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

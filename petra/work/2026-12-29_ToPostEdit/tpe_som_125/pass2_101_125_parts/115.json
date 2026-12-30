@@ -1,0 +1,41 @@
+{
+  "index": 115,
+  "filename": "mdcbenchcollector__som_Latn-BASE__07c6a3439f254964a29b520db4a1062a.wav",
+  "duration": "01:12",
+  "speaker": "subeirr1",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "[Een] run ahaantii [een] guryaha horta way kala duwan yihiin, dadka qaarna waxay isticmaalaan qasabado ama tuubooyin oo kale ayay isticmaalaan, [een] dadka qaarna waxay isticmaalaan taangiyo. Si biyaha loo ilaaliyo oo kale [een] aniga shakhsi ahaan oo kale taangi baan isticmaalaa biyihii igu jiraan oo 5 fusto qaada. [Een] si aan biyaha u ilaaliyo run ahaantii horta waan ka ilaaliyaa inaan inaan ku ciyaaro ama weysada oo kale biyo badan inaan isticmaalo. Haddaan mayranayo ama qubaysanayo oo kale inaan biyo badan aanan u baahnayn jirkayga oo kale aanan isticmaalo waan iska ilaaliyaa. [Een] deriska oo kale biyaha hadday u baahdaan waan siiyaa oo iyaga kulli waa sadaqo laakiin biyaha ciyaar-ciyaarta magaciisa [een] ku daata oo kale waan run ahaantii waan ka taxadaraa aad baan u ilaaliyaa. Haddii [een] guri mar aan degganaan jiray qasabad baa ku jirtay, [een] qasabadda haddii cillad ay keento oo kale biyuhu ay tifqaan oo kale, [een] isla markii waxaan u yeeri jiray qof hagaajiya si biyaha dambe [een] magaciisa u khasaarin. [Een] aad baan u ilaalin jiray qasabadda inaan beddelo hadday daxalaysato inaan beddelo, hadday cillad keento inaan magaciisa aan cilladdaas aan xalliyo ama magaciisa qof xalliya aan u yeero si magaciisa biyihii khasaari lahaa ee magaciisa kayd iigu noqon lahaayeen oo biyihii dhan ayan iga khasaarin.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "no",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 12,
+  "hesitations_note": "12 hesitations ([een]) counted across the 01:12 recording; natural spoken delivery.",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}

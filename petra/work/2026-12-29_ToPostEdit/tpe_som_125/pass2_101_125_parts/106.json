@@ -1,0 +1,41 @@
+{
+  "index": 106,
+  "filename": "telegram__PRIVATE-g5-lang=som_Latn-cat=BASE-spk1=fit_nasser-spk2=qadiro2__40545.ogg",
+  "duration": "01:48",
+  "speaker": "qadiro2",
+  "expected_language": "Somali",
+  "language_basis": "metadata",
+  "detected_language": "Somali",
+  "transcription": "Haa niyow horta sabab way fiican tahay oo marka la kala dooranayo ma garanaysaa qof kastaaba wuxuu ka leeyahay shakhsiyaddiisa iyo doorashadiisa. Mana xuma labada qof inay ma garanaysaa ay kala duwanaadaan oo waxaan dee qof kasta oo bini aadam ah qof la mid ah ma joogo adduunka ogtahay, qof kastaaba wuu ka duwan yahay qofka kale. {So} waa in uu aniga ahaantayda waxaa ila qurux badan waxaa maanta dharka aniga maanta i farxad galinaya ama faqiir aan ahaado ama taajir aan ahaado dharka aniga i farxad galinaya inaan anigu gashado oon iskuulka ku aado saasaa aan raaxo ku dareemayaa. {Even} aniga markaan yaryarayn markii iskuulka dirayska naloo xidho xataa anagoo wax haysan yacnii aniga ahaan ilamay qurux badnayn jirin. Waayo maalin walba isla dharkii baan arkayaa yacnii maskaxdaydii baa waxaan la qabsanaysaa. Markaa aniga ahaan aad baan u taageeraa qofku inuu xidho maalin walba jawi ka duwan jawigii shalaytoole. Waayo markaad soo kacdo ka ma fikiraysid [een] bal caddima luguugu koodiyo dirayskiina luguu diyaariyo waxaa ka ma fikiraysid dhac labadaada shay ee ugu horreeya isku tuuraysaa adigoo iska labisanaya saana waad ku bixi kartaa. {So} aniga ahaan fikirkaas horta haddii aan dadka ka dhaadhicin karo xataa waxyaabaan ku dareemayo markaan dirayska xidhanahay iyo markaan dareemayo markaan bila dirayska ahay dadka waan ka dhaadhicin lahaa. Waayo anigu markaan dirayska xidhanahay raaxo kuma dareemo waayo dadkoo dhan baa isku eg nahay, mana rabo inaan dadkoo dhan isku ekaano. Kaliyata aniga waxaan rabaa inaan anigu shakhsiyad gaar ah yeesho inaan dharka aniga ii khaaska ah inaan iska xidho waxyaabahaas oo kale.",
+  "problems": {
+    "Unintelligible": "no",
+    "Music": "no",
+    "Audible speech": "no",
+    "Silence over 10 s": "no",
+    "Not one take": "no",
+    "Distorted": "no",
+    "Wrong language": "no",
+    "Too short": "no"
+  },
+  "verdict": "Accepted",
+  "notes": {
+    "Pause over 5 s": "no",
+    "Codeswitching": "yes – {So} (00:22); {even} (00:41); {So} (01:18)",
+    "Noise": "no"
+  },
+  "flags": {
+    "Personal info": "no",
+    "Offensive": "no",
+    "Copyrighted": "no",
+    "Public figure": "no"
+  },
+  "hesitations_found": 1,
+  "hesitations_note": "1 hesitation ([een] at 01:07) in the 01:48 clip; rechecked — speaker speaks fluidly with conversational discourse fillers (yacnii, ma garanaysaa).",
+  "reading_suspected": "no",
+  "confidence": "high",
+  "check": "none",
+  "review_status": "Ready for human sign-off",
+  "pass2_audit_completed": true,
+  "amplified_slice_inspected": true,
+  "audio_verified": true
+}
