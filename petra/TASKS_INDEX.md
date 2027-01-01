@@ -1,23 +1,35 @@
-# PETRa Tasks Index (Organized Chronologically)
+# PETRa Tasks Index (Organized by Workflow Type → Date)
 
-All outputs (`petra/output/`) and working shards (`petra/work/`) are grouped into dated task folders while keeping core scripts, config, docs, and source audio directories in place so pipeline paths remain intact.
+All outputs (`petra/output/`) and working shards (`petra/work/`) are grouped by **workflow type first, then date** (`<Type>/<YYYY-MM-DD>/`). Core scripts, config, docs, and metadata files remain in place so pipeline paths stay intact.
 
 ---
 
-## 1. `2026-12-28_NotDone_and_KhmerNew`
-- **Source audio:** `petra/not_done_clips/` (and reference docs in `petra/8 languages/`)
-- **Outputs:** `petra/output/2026-12-28_NotDone_and_KhmerNew/`
+## 1. `NotDone/2026-12-28`
+- **Source metadata:** `petra/not_done_clips/` (audio removed; `manifest.csv` & `clips.csv` kept)
+- **Outputs:** `petra/output/NotDone/2026-12-28/`
   - `PETRa_8_Languages_Quality_Audit_Report.pdf`
   - `not_done_transcripts_all_8_languages.csv`
-  - `newTranscriptions27.12/` (`PETRa_Khmer_khm_Khmr-BASE_New_395.docx`, `*_NotDone.docx`, `Vietnamese ـــــــــــ.docx`)
-  - Audit JSONs & Summary MDs: Khmer New (395), Mandarin (9), Pashto (177), Shona (213), Somali (89), Tajik (19)
-- **Work dir:** `petra/work/2026-12-28_NotDone_and_KhmerNew/khm_new_395/`
+  - `PETRa_Mandarin-Chinese_cmn_Hans-BASE_NotDone.docx`, Audit JSON & Summary MD (9 clips)
+  - `PETRa_Pashto_pbt-AF_Arab-BASE_NotDone.docx`, Audit JSON & Summary MD (177 clips)
+  - `PETRa_Shona_sna_Latn-BASE_NotDone.docx`, Audit JSON & Summary MD (213 clips)
+  - `PETRa_Somali_som_Latn-BASE_NotDone.docx`, Audit JSON & Summary MD (89 clips)
+  - `PETRa_Tajik_tgk_Cyrl-BASE_NotDone.docx`, Audit JSON & Summary MD (19 clips)
+  - `Vietnamese ـــــــــــ.docx`
 
 ---
 
-## 2. `2026-12-29_ToPostEdit`
-- **Source audio:** `petra/to_post_edit/`
-- **Outputs:** `petra/output/2026-12-29_ToPostEdit/`
+## 2. `KhmerNew/2026-12-28`
+- **Outputs:** `petra/output/KhmerNew/2026-12-28/`
+  - `PETRa_Khmer_khm_Khmr-BASE_New_395.docx`
+  - `PETRa_Audit_Khmer_New_395_clips.json`
+  - `PETRa_Audit_Summary_Khmer_New_395_clips.md`
+- **Work dir:** `petra/work/KhmerNew/2026-12-28/khm_new_395/`
+
+---
+
+## 3. `ToPostEdit/2026-12-29`
+- **Source metadata:** `petra/to_post_edit/manifest.csv` (audio removed)
+- **Outputs:** `petra/output/ToPostEdit/2026-12-29/`
   - `duplicates_vs_to_post_edit.csv`
   - Mandarin Chinese (3 clips) — DOCX, Audit JSON, Summary MD
   - Shona (33 clips) — DOCX, Audit JSON, Summary MD
@@ -25,17 +37,16 @@ All outputs (`petra/output/`) and working shards (`petra/work/`) are grouped int
   - Pashto (347 clips) — DOCX, Audit JSON, Summary MD
   - Tajik (387 clips, two-pass blind audit) — DOCX, Audit JSON, Summary MD
   - Vietnamese (369 clips, **Pass 1 only**) — DOCX, Audit JSON, Summary MD
-- **Work dir:** `petra/work/2026-12-29_ToPostEdit/` (`tpe_cmn_3`, `tpe_sna_33`, `tpe_som_125`, `tpe_pbt_347`, `tpe_tgk_387`, `tpe_vie_369`)
+- **Work dir:** `petra/work/ToPostEdit/2026-12-29/` (`tpe_cmn_3`, `tpe_sna_33`, `tpe_som_125`, `tpe_pbt_347`, `tpe_tgk_387`, `tpe_vie_369`)
 
 ---
 
-## 3. `2026-12-30_NewAudioClips`
-- **Source audio:** `petra/NewAudioClips12.30/` (archives + `extracted/`)
-- **Outputs:** `petra/output/2026-12-30_NewAudioClips/`
+## 4. `NewAudioClips/2026-12-30`
+- **Outputs:** `petra/output/NewAudioClips/2026-12-30/`
   - Somali (10 clips, **Pass 1 only**) — DOCX, Audit JSON, Summary MD
   - Mandarin Chinese (27 clips, **Pass 1 only**) — DOCX, Audit JSON, Summary MD
   - Pashto (81 clips, **Pass 1 only**) — DOCX, Audit JSON, Summary MD
-- **Work dir:** `petra/work/2026-12-30_NewAudioClips/` (`new_1230_som_10`, `new_1230_cmn_27`, `new_1230_pbt_81`)
+- **Work dir:** `petra/work/NewAudioClips/2026-12-30/` (`new_1230_som_10`, `new_1230_cmn_27`, `new_1230_pbt_81`)
 
 ---
 
